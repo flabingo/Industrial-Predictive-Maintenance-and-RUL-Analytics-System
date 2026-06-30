@@ -1,0 +1,22 @@
+project:
+  name: Industrial Predictive Maintenance & RUL Analytics System
+  domain: Aerospace turbofan engine fleet health monitoring
+  dataset: NASA C-MAPSS Turbofan Engine Degradation Dataset
+
+paths:
+  raw_data: data/raw
+  interim_data: data/interim
+  processed_data: data/processed
+  reports: reports
+  models: models
+  logs: logs
+
+rul:
+  cap_cycles: 125
+  warning_threshold_cycles: 30
+  critical_threshold_cycles: 15
+
+preprocessing:
+  low_variance_threshold: 0.0001
+  scaling_strategy: standard
+  rolling_windows: [5, 10, 20]
